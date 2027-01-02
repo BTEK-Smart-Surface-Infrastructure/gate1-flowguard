@@ -1,9 +1,9 @@
 # Gate 1: FlowGuard (v1.0.0)
 
-A pre-flight safety gate that stops AI coding tools from breaking routes, leaking keys, or double-charging customers before changes go live.
+Pre-flight safety check that catches broken routes, key leaks, and double charges before AI code changes deploy.
 
-## Get the Package (One-Time Purchase)
-- **Individual () | Team / Commercial ():** https://launchhourstudios.com
+## Get the Package (One-Time)
+- **Individual ($29) | Team ($79):** https://boonestar765.gumroad.com/l/gate1-flowguard
 - **Support:** hello@launchhourstudios.com
 
-Built by **BOONE HOUSE** (https://launchhourstudios.com)
+Includes offline quickstart, `SKILL.md`, and SHA256SUMS.txt verification. Built by **BOONE HOUSE** (https://launchhourstudios.com).
